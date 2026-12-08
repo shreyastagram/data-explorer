@@ -1,0 +1,9 @@
+fastapi==0.165.1
+uvicorn[standard]
+clickhouse-connect==1.14.0
+boto3==1.44.18
+sqlglot==30.38.0
+httpx==0.29.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+sse-starlette==3.7.1

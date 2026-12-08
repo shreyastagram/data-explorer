@@ -1,0 +1,27 @@
+# Revenue definitions compared on the 3,684,736 valid source trips (pyarrow over the source parquet, 2026-12-08)
+# Chosen: B = total_amount excluding payment_type 3 (No charge) and 4 (Dispute). Live DB after clean replay: all = 109892432.8, charged = 108729233.11, excluded rows = 42507 (identical).
+## valid rows by payment_type: rows, sum(total_amount), sum(fare_amount)
+  0 Flex fare     1,087,915  $   34,470,392.10  31.37%
+  1 Credit card   2,249,466  $   66,618,970.84  60.62%
+  2 Cash            304,848  $    7,639,870.17   6.95%
+  3 No charge        12,146  $      276,233.59   0.25%
+  4 Dispute          30,361  $      886,966.10   0.81%
+  ALL                3,684,736  $  109,892,432.80
+## rejected negative_amount rows by payment_type: rows, sum(total_amount)
+  0 Flex fare          32  $       -229.27
+  1 Credit card       268  $     -3,178.66
+  2 Cash            9,169  $   -288,677.68
+  3 No charge       4,491  $   -127,666.77
+  4 Dispute        26,039  $   -791,155.79
+## top 10 pickup zones: A = all valid total_amount | B = excluding No charge (3) + Dispute (4)
+   1  A: 132 $ 11,484,788.50 (145,232)   B: 132 $ 11,133,937.98 (138,889)
+   2  A: 138 $  5,770,622.59 (83,247)   B: 138 $  5,662,891.44 (81,347)
+   3  A: 161 $  3,898,377.86 (144,934)   B: 161 $  3,857,817.05 (143,094)
+   4  A: 236 $  3,456,640.33 (152,605)   B: 236 $  3,436,500.30 (151,411)
+   5  A: 237 $  3,456,308.84 (158,857)   B: 237 $  3,428,315.05 (157,182)
+   6  A: 230 $  3,107,846.43 (104,423)   B: 230 $  3,064,813.58 (102,658)
+   7  A: 186 $  2,820,099.08 (109,245)   B: 186 $  2,786,854.07 (107,675)
+   8  A: 162 $  2,780,153.29 (107,550)   B: 162 $  2,756,866.24 (106,342)
+   9  A: 142 $  2,556,612.02 (109,014)   B: 142 $  2,536,980.67 (107,911)
+  10  A:  79 $  2,536,098.52 (100,189)   B:  79 $  2,519,468.06 (99,311)
+## same ranking: True

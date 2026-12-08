@@ -1,0 +1,4 @@
+boto3==1.44.18
+clickhouse-connect==1.14.0
+pyarrow==26.0.1
+tzdata==2026.6

@@ -1,0 +1,4975 @@
+[
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:00",
+"fare_amount": 0.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:01",
+"fare_amount": 1.0,
+"pu_location_id": 101,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:02",
+"fare_amount": 2.0,
+"pu_location_id": 102,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:03",
+"fare_amount": 3.0,
+"pu_location_id": 103,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:04",
+"fare_amount": 4.0,
+"pu_location_id": 104,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:05",
+"fare_amount": 5.0,
+"pu_location_id": 105,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:06",
+"fare_amount": 6.0,
+"pu_location_id": 106,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:03",
+"fare_amount": 3.0,
+"pu_location_id": 103,
+"trip_distance": -3.2
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:07",
+"fare_amount": 7.0,
+"pu_location_id": 107,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:08",
+"fare_amount": 8.0,
+"pu_location_id": 108,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:09",
+"fare_amount": 9.0,
+"pu_location_id": 109,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:10",
+"fare_amount": 10.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:11",
+"fare_amount": 11.0,
+"pu_location_id": 111,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:12",
+"fare_amount": 12.0,
+"pu_location_id": 112,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:13",
+"fare_amount": 13.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:00",
+"fare_amount": 0.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:01",
+"fare_amount": 1.0,
+"pu_location_id": 101,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:04",
+"fare_amount": 4.0,
+"pu_location_id": 104,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:06",
+"fare_amount": 6.0,
+"pu_location_id": 106,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:07",
+"fare_amount": 7.0,
+"pu_location_id": 107,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:08",
+"fare_amount": 8.0,
+"pu_location_id": 108,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:09",
+"fare_amount": 9.0,
+"pu_location_id": 109,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:10",
+"fare_amount": 10.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:11",
+"fare_amount": 11.0,
+"pu_location_id": 111,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:12",
+"fare_amount": 12.0,
+"pu_location_id": 112,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:13",
+"fare_amount": 13.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:00",
+"fare_amount": 0.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:01",
+"fare_amount": 1.0,
+"pu_location_id": 101,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:04",
+"fare_amount": 4.0,
+"pu_location_id": 104,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:06",
+"fare_amount": 6.0,
+"pu_location_id": 106,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:14",
+"fare_amount": 14.0,
+"pu_location_id": 114,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:15",
+"fare_amount": 15.0,
+"pu_location_id": 115,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:16",
+"fare_amount": 16.0,
+"pu_location_id": 116,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:17",
+"fare_amount": 17.0,
+"pu_location_id": 117,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:18",
+"fare_amount": 18.0,
+"pu_location_id": 118,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:19",
+"fare_amount": 19.0,
+"pu_location_id": 119,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:20",
+"fare_amount": 20.0,
+"pu_location_id": 120,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:08",
+"fare_amount": 8.0,
+"pu_location_id": 108,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:09",
+"fare_amount": 9.0,
+"pu_location_id": 109,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:15",
+"fare_amount": "N/A",
+"pu_location_id": 115,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:21",
+"fare_amount": 21.0,
+"pu_location_id": 121,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:22",
+"fare_amount": 22.0,
+"pu_location_id": 122,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:23",
+"fare_amount": 23.0,
+"pu_location_id": 123,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:24",
+"fare_amount": 24.0,
+"pu_location_id": 124,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:25",
+"fare_amount": 25.0,
+"pu_location_id": 125,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:26",
+"fare_amount": 26.0,
+"pu_location_id": 126,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:27",
+"fare_amount": 27.0,
+"pu_location_id": 127,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:14",
+"fare_amount": 14.0,
+"pu_location_id": 114,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:20",
+"fare_amount": 20.0,
+"pu_location_id": 120,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "not-a-date",
+"fare_amount": 21.0,
+"pu_location_id": 121,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:27",
+"fare_amount": "N/A",
+"pu_location_id": 127,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:28",
+"fare_amount": 28.0,
+"pu_location_id": 128,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:29",
+"fare_amount": 29.0,
+"pu_location_id": 129,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:30",
+"fare_amount": 30.0,
+"pu_location_id": 130,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:31",
+"fare_amount": 31.0,
+"pu_location_id": 131,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:32",
+"fare_amount": 32.0,
+"pu_location_id": 132,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:33",
+"fare_amount": 33.0,
+"pu_location_id": 133,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:34",
+"fare_amount": 34.0,
+"pu_location_id": 134,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:24",
+"fare_amount": 24.0,
+"pu_location_id": 124,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:35",
+"fare_amount": 35.0,
+"pu_location_id": 135,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:36",
+"fare_amount": 36.0,
+"pu_location_id": 136,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:37",
+"fare_amount": 37.0,
+"pu_location_id": 137,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:38",
+"fare_amount": 38.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:39",
+"fare_amount": 39.0,
+"pu_location_id": 139,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:40",
+"fare_amount": 40.0,
+"pu_location_id": 140,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:41",
+"fare_amount": 41.0,
+"pu_location_id": 141,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:33",
+"fare_amount": 33.0,
+"pu_location_id": 133,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:37",
+"fare_amount": 37.0,
+"pu_location_id": 9999,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:42",
+"fare_amount": 42.0,
+"pu_location_id": 142,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:43",
+"fare_amount": 43.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:44",
+"fare_amount": 44.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:45",
+"fare_amount": 45.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:46",
+"fare_amount": 46.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:47",
+"fare_amount": 47.0,
+"pu_location_id": 147,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:48",
+"fare_amount": 48.0,
+"pu_location_id": 148,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:42",
+"fare_amount": 42.0,
+"pu_location_id": 142,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:43",
+"fare_amount": 43.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:44",
+"fare_amount": 44.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:45",
+"fare_amount": 45.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:46",
+"fare_amount": 46.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:47",
+"fare_amount": 47.0,
+"pu_location_id": 147,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:48",
+"fare_amount": 48.0,
+"pu_location_id": 148,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:49",
+"fare_amount": 49.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:50",
+"fare_amount": 50.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:51",
+"fare_amount": 51.0,
+"pu_location_id": 101,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:52",
+"fare_amount": 52.0,
+"pu_location_id": 102,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:53",
+"fare_amount": 53.0,
+"pu_location_id": 103,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:54",
+"fare_amount": 54.0,
+"pu_location_id": 104,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:55",
+"fare_amount": 55.0,
+"pu_location_id": 105,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:43",
+"fare_amount": 43.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:47",
+"fare_amount": 47.0,
+"pu_location_id": 147,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:56",
+"fare_amount": 56.0,
+"pu_location_id": 106,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:57",
+"fare_amount": 57.0,
+"pu_location_id": 107,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:58",
+"fare_amount": 58.0,
+"pu_location_id": 108,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:59",
+"fare_amount": 59.0,
+"pu_location_id": 109,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:00",
+"fare_amount": 60.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:01",
+"fare_amount": 61.0,
+"pu_location_id": 111,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:02",
+"fare_amount": 62.0,
+"pu_location_id": 112,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:49",
+"fare_amount": 49.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:50",
+"fare_amount": 50.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:00:52",
+"fare_amount": 52.0,
+"pu_location_id": 102,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:03",
+"fare_amount": 63.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:04",
+"fare_amount": 64.0,
+"pu_location_id": 114,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:05",
+"fare_amount": 65.0,
+"pu_location_id": 115,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:06",
+"fare_amount": 66.0,
+"pu_location_id": 116,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:07",
+"fare_amount": 67.0,
+"pu_location_id": 117,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:08",
+"fare_amount": 68.0,
+"pu_location_id": 118,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:09",
+"fare_amount": 69.0,
+"pu_location_id": 119,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:00",
+"fare_amount": 60.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:01",
+"fare_amount": 61.0,
+"pu_location_id": 111,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:10",
+"fare_amount": 70.0,
+"pu_location_id": 120,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:11",
+"fare_amount": 71.0,
+"pu_location_id": 121,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:12",
+"fare_amount": 72.0,
+"pu_location_id": 122,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:13",
+"fare_amount": 73.0,
+"pu_location_id": 123,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:14",
+"fare_amount": 74.0,
+"pu_location_id": 124,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:15",
+"fare_amount": 75.0,
+"pu_location_id": 125,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:16",
+"fare_amount": 76.0,
+"pu_location_id": 126,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:03",
+"fare_amount": 63.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:09",
+"fare_amount": 69.0,
+"pu_location_id": 119,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "not-a-date",
+"fare_amount": 76.0,
+"pu_location_id": 126,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:17",
+"fare_amount": 77.0,
+"pu_location_id": 127,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:18",
+"fare_amount": 78.0,
+"pu_location_id": 128,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:19",
+"fare_amount": 79.0,
+"pu_location_id": 129,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:20",
+"fare_amount": 80.0,
+"pu_location_id": 130,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:21",
+"fare_amount": 81.0,
+"pu_location_id": 131,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:22",
+"fare_amount": 82.0,
+"pu_location_id": 132,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:23",
+"fare_amount": 83.0,
+"pu_location_id": 133,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:24",
+"fare_amount": 84.0,
+"pu_location_id": 134,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:25",
+"fare_amount": 85.0,
+"pu_location_id": 135,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:26",
+"fare_amount": 86.0,
+"pu_location_id": 136,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:27",
+"fare_amount": 87.0,
+"pu_location_id": 137,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:28",
+"fare_amount": 88.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:29",
+"fare_amount": 89.0,
+"pu_location_id": 139,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:30",
+"fare_amount": 90.0,
+"pu_location_id": 140,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:21",
+"fare_amount": 81.0,
+"pu_location_id": 131,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:23",
+"fare_amount": 83.0,
+"pu_location_id": 133,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:31",
+"fare_amount": 91.0,
+"pu_location_id": 141,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:32",
+"fare_amount": 92.0,
+"pu_location_id": 142,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:33",
+"fare_amount": 93.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:34",
+"fare_amount": 94.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:35",
+"fare_amount": 95.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:36",
+"fare_amount": 96.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:37",
+"fare_amount": 97.0,
+"pu_location_id": 147,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:29",
+"fare_amount": 89.0,
+"pu_location_id": 139,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:38",
+"fare_amount": 98.0,
+"pu_location_id": 148,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:39",
+"fare_amount": 99.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:40",
+"fare_amount": 100.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:41",
+"fare_amount": 101.0,
+"pu_location_id": 101,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:42",
+"fare_amount": 102.0,
+"pu_location_id": 102,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:43",
+"fare_amount": 103.0,
+"pu_location_id": 103,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:44",
+"fare_amount": 104.0,
+"pu_location_id": 104,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:32",
+"fare_amount": 92.0,
+"pu_location_id": 142,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:36",
+"fare_amount": 96.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:38",
+"fare_amount": 98.0,
+"pu_location_id": 9999,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"fare_amount": 100.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:45",
+"fare_amount": 105.0,
+"pu_location_id": 105,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:46",
+"fare_amount": 106.0,
+"pu_location_id": 106,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:47",
+"fare_amount": 107.0,
+"pu_location_id": 107,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:48",
+"fare_amount": 108.0,
+"pu_location_id": 108,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:49",
+"fare_amount": 109.0,
+"pu_location_id": 109,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:50",
+"fare_amount": 110.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:51",
+"fare_amount": 111.0,
+"pu_location_id": 111,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:41",
+"fare_amount": 101.0,
+"pu_location_id": 101,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:43",
+"fare_amount": 103.0,
+"pu_location_id": 103,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:52",
+"fare_amount": 112.0,
+"pu_location_id": 112,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:53",
+"fare_amount": 113.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:54",
+"fare_amount": 114.0,
+"pu_location_id": 114,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:55",
+"fare_amount": 115.0,
+"pu_location_id": 115,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:56",
+"fare_amount": 116.0,
+"pu_location_id": 116,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:57",
+"fare_amount": 117.0,
+"pu_location_id": 117,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:58",
+"fare_amount": 118.0,
+"pu_location_id": 118,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:46",
+"fare_amount": 106.0,
+"pu_location_id": 106,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:52",
+"fare_amount": 112.0,
+"pu_location_id": 112,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:53",
+"fare_amount": 113.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:54",
+"fare_amount": 114.0,
+"pu_location_id": 114,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:55",
+"fare_amount": 115.0,
+"pu_location_id": 115,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:56",
+"fare_amount": 116.0,
+"pu_location_id": 116,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:57",
+"fare_amount": 117.0,
+"pu_location_id": 117,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:58",
+"fare_amount": 118.0,
+"pu_location_id": 118,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:46",
+"fare_amount": 106.0,
+"pu_location_id": 106,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:59",
+"fare_amount": 119.0,
+"pu_location_id": 119,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:00",
+"fare_amount": 120.0,
+"pu_location_id": 120,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:01",
+"fare_amount": 121.0,
+"pu_location_id": 121,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:02",
+"fare_amount": 122.0,
+"pu_location_id": 122,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:03",
+"fare_amount": 123.0,
+"pu_location_id": 123,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:04",
+"fare_amount": 124.0,
+"pu_location_id": 124,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:05",
+"fare_amount": 125.0,
+"pu_location_id": 125,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:53",
+"fare_amount": 113.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"fare_amount": 120.0,
+"pu_location_id": 120,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:06",
+"fare_amount": 126.0,
+"pu_location_id": 126,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:07",
+"fare_amount": 127.0,
+"pu_location_id": 127,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:08",
+"fare_amount": 128.0,
+"pu_location_id": 128,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:09",
+"fare_amount": 129.0,
+"pu_location_id": 129,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:10",
+"fare_amount": 130.0,
+"pu_location_id": 130,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:11",
+"fare_amount": 131.0,
+"pu_location_id": 131,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:12",
+"fare_amount": 132.0,
+"pu_location_id": 132,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:01:59",
+"fare_amount": 119.0,
+"pu_location_id": 119,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:13",
+"fare_amount": 133.0,
+"pu_location_id": 133,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:14",
+"fare_amount": 134.0,
+"pu_location_id": 134,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:15",
+"fare_amount": 135.0,
+"pu_location_id": 135,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:16",
+"fare_amount": 136.0,
+"pu_location_id": 136,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:17",
+"fare_amount": 137.0,
+"pu_location_id": 137,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:18",
+"fare_amount": 138.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:19",
+"fare_amount": 139.0,
+"pu_location_id": 139,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"fare_amount": 138.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:20",
+"fare_amount": 140.0,
+"pu_location_id": 140,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:21",
+"fare_amount": 141.0,
+"pu_location_id": 141,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:22",
+"fare_amount": 142.0,
+"pu_location_id": 142,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:23",
+"fare_amount": 143.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:24",
+"fare_amount": 144.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:25",
+"fare_amount": 145.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:26",
+"fare_amount": 146.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:16",
+"fare_amount": 136.0,
+"pu_location_id": 136,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:27",
+"fare_amount": 147.0,
+"pu_location_id": 147,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:28",
+"fare_amount": 148.0,
+"pu_location_id": 148,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:29",
+"fare_amount": 149.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:30",
+"fare_amount": 150.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:31",
+"fare_amount": 151.0,
+"pu_location_id": 101,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:32",
+"fare_amount": 152.0,
+"pu_location_id": 102,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:33",
+"fare_amount": 153.0,
+"pu_location_id": 103,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:24",
+"fare_amount": 144.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:25",
+"fare_amount": 145.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:27",
+"fare_amount": 147.0,
+"pu_location_id": 147,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:28",
+"fare_amount": 148.0,
+"pu_location_id": 148,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:29",
+"fare_amount": 149.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:30",
+"fare_amount": 150.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:31",
+"fare_amount": 151.0,
+"pu_location_id": 101,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:32",
+"fare_amount": 152.0,
+"pu_location_id": 102,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:33",
+"fare_amount": 153.0,
+"pu_location_id": 103,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:24",
+"fare_amount": 144.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:25",
+"fare_amount": 145.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "not-a-date",
+"fare_amount": 149.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:30",
+"fare_amount": 150.0,
+"pu_location_id": 100,
+"trip_distance": -3.2
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:34",
+"fare_amount": 154.0,
+"pu_location_id": 104,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:35",
+"fare_amount": 155.0,
+"pu_location_id": 105,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:36",
+"fare_amount": 156.0,
+"pu_location_id": 106,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:37",
+"fare_amount": 157.0,
+"pu_location_id": 107,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:38",
+"fare_amount": 158.0,
+"pu_location_id": 108,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:39",
+"fare_amount": 159.0,
+"pu_location_id": 109,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:40",
+"fare_amount": 160.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:41",
+"fare_amount": 161.0,
+"pu_location_id": 111,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:42",
+"fare_amount": 162.0,
+"pu_location_id": 112,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:43",
+"fare_amount": 163.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:44",
+"fare_amount": 164.0,
+"pu_location_id": 114,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:45",
+"fare_amount": 165.0,
+"pu_location_id": 115,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:46",
+"fare_amount": 166.0,
+"pu_location_id": 116,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:47",
+"fare_amount": 167.0,
+"pu_location_id": 117,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:35",
+"fare_amount": 155.0,
+"pu_location_id": 105,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "not-a-date",
+"fare_amount": 165.0,
+"pu_location_id": 115,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"fare_amount": 166.0,
+"pu_location_id": 116,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:47",
+"fare_amount": "N/A",
+"pu_location_id": 117,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:48",
+"fare_amount": 168.0,
+"pu_location_id": 118,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:49",
+"fare_amount": 169.0,
+"pu_location_id": 119,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:50",
+"fare_amount": 170.0,
+"pu_location_id": 120,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:51",
+"fare_amount": 171.0,
+"pu_location_id": 121,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:52",
+"fare_amount": 172.0,
+"pu_location_id": 122,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:53",
+"fare_amount": 173.0,
+"pu_location_id": 123,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:54",
+"fare_amount": 174.0,
+"pu_location_id": 124,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:44",
+"fare_amount": 164.0,
+"pu_location_id": 114,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:55",
+"fare_amount": 175.0,
+"pu_location_id": 125,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:56",
+"fare_amount": 176.0,
+"pu_location_id": 126,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:57",
+"fare_amount": 177.0,
+"pu_location_id": 127,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:58",
+"fare_amount": 178.0,
+"pu_location_id": 128,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:59",
+"fare_amount": 179.0,
+"pu_location_id": 129,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:00",
+"fare_amount": 180.0,
+"pu_location_id": 130,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:01",
+"fare_amount": 181.0,
+"pu_location_id": 131,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:51",
+"fare_amount": 171.0,
+"pu_location_id": 121,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:52",
+"fare_amount": 172.0,
+"pu_location_id": 122,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:02",
+"fare_amount": 182.0,
+"pu_location_id": 132,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:03",
+"fare_amount": 183.0,
+"pu_location_id": 133,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:04",
+"fare_amount": 184.0,
+"pu_location_id": 134,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:05",
+"fare_amount": 185.0,
+"pu_location_id": 135,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:06",
+"fare_amount": 186.0,
+"pu_location_id": 136,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:07",
+"fare_amount": 187.0,
+"pu_location_id": 137,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:08",
+"fare_amount": 188.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:55",
+"fare_amount": 175.0,
+"pu_location_id": 125,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:56",
+"fare_amount": 176.0,
+"pu_location_id": 126,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:02:57",
+"fare_amount": 177.0,
+"pu_location_id": 127,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:00",
+"fare_amount": 180.0,
+"pu_location_id": 130,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:09",
+"fare_amount": 189.0,
+"pu_location_id": 139,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:10",
+"fare_amount": 190.0,
+"pu_location_id": 140,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:11",
+"fare_amount": 191.0,
+"pu_location_id": 141,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:12",
+"fare_amount": 192.0,
+"pu_location_id": 142,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:13",
+"fare_amount": 193.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:14",
+"fare_amount": 194.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:15",
+"fare_amount": 195.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:07",
+"fare_amount": 187.0,
+"pu_location_id": 137,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:08",
+"fare_amount": 188.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:10",
+"fare_amount": 190.0,
+"pu_location_id": 9999,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:16",
+"fare_amount": 196.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:17",
+"fare_amount": 197.0,
+"pu_location_id": 147,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:18",
+"fare_amount": 198.0,
+"pu_location_id": 148,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:19",
+"fare_amount": 199.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:20",
+"fare_amount": 200.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:21",
+"fare_amount": 201.0,
+"pu_location_id": 101,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:22",
+"fare_amount": 202.0,
+"pu_location_id": 102,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:09",
+"fare_amount": 189.0,
+"pu_location_id": 139,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:23",
+"fare_amount": 203.0,
+"pu_location_id": 103,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:24",
+"fare_amount": 204.0,
+"pu_location_id": 104,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:25",
+"fare_amount": 205.0,
+"pu_location_id": 105,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:26",
+"fare_amount": 206.0,
+"pu_location_id": 106,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:27",
+"fare_amount": 207.0,
+"pu_location_id": 107,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:28",
+"fare_amount": 208.0,
+"pu_location_id": 108,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:29",
+"fare_amount": 209.0,
+"pu_location_id": 109,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:18",
+"fare_amount": 198.0,
+"pu_location_id": 148,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:21",
+"fare_amount": 201.0,
+"pu_location_id": 101,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:22",
+"fare_amount": 202.0,
+"pu_location_id": 102,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:23",
+"fare_amount": "N/A",
+"pu_location_id": 103,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:25",
+"fare_amount": 205.0,
+"pu_location_id": 105,
+"trip_distance": -3.2
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:30",
+"fare_amount": 210.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:31",
+"fare_amount": 211.0,
+"pu_location_id": 111,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:32",
+"fare_amount": 212.0,
+"pu_location_id": 112,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:33",
+"fare_amount": 213.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:34",
+"fare_amount": 214.0,
+"pu_location_id": 114,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:35",
+"fare_amount": 215.0,
+"pu_location_id": 115,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:36",
+"fare_amount": 216.0,
+"pu_location_id": 116,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:26",
+"fare_amount": 206.0,
+"pu_location_id": 106,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:36",
+"fare_amount": 216.0,
+"pu_location_id": 116,
+"trip_distance": -3.2
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:37",
+"fare_amount": 217.0,
+"pu_location_id": 117,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:38",
+"fare_amount": 218.0,
+"pu_location_id": 118,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:39",
+"fare_amount": 219.0,
+"pu_location_id": 119,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:40",
+"fare_amount": 220.0,
+"pu_location_id": 120,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:41",
+"fare_amount": 221.0,
+"pu_location_id": 121,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:42",
+"fare_amount": 222.0,
+"pu_location_id": 122,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:43",
+"fare_amount": 223.0,
+"pu_location_id": 123,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:30",
+"fare_amount": 210.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:37",
+"fare_amount": 217.0,
+"pu_location_id": 117,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:38",
+"fare_amount": 218.0,
+"pu_location_id": 118,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:39",
+"fare_amount": 219.0,
+"pu_location_id": 119,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:40",
+"fare_amount": 220.0,
+"pu_location_id": 120,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:41",
+"fare_amount": 221.0,
+"pu_location_id": 121,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:42",
+"fare_amount": 222.0,
+"pu_location_id": 122,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:43",
+"fare_amount": 223.0,
+"pu_location_id": 123,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:30",
+"fare_amount": 210.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "not-a-date",
+"fare_amount": 219.0,
+"pu_location_id": 119,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:42",
+"fare_amount": 222.0,
+"pu_location_id": 122,
+"trip_distance": -3.2
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:44",
+"fare_amount": 224.0,
+"pu_location_id": 124,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:45",
+"fare_amount": 225.0,
+"pu_location_id": 125,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:46",
+"fare_amount": 226.0,
+"pu_location_id": 126,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:47",
+"fare_amount": 227.0,
+"pu_location_id": 127,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:48",
+"fare_amount": 228.0,
+"pu_location_id": 128,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:49",
+"fare_amount": 229.0,
+"pu_location_id": 129,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:50",
+"fare_amount": 230.0,
+"pu_location_id": 130,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:38",
+"fare_amount": 218.0,
+"pu_location_id": 118,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:41",
+"fare_amount": 221.0,
+"pu_location_id": 121,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "not-a-date",
+"fare_amount": 228.0,
+"pu_location_id": 128,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:51",
+"fare_amount": 231.0,
+"pu_location_id": 131,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:52",
+"fare_amount": 232.0,
+"pu_location_id": 132,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:53",
+"fare_amount": 233.0,
+"pu_location_id": 133,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:54",
+"fare_amount": 234.0,
+"pu_location_id": 134,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:55",
+"fare_amount": 235.0,
+"pu_location_id": 135,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:56",
+"fare_amount": 236.0,
+"pu_location_id": 136,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:57",
+"fare_amount": 237.0,
+"pu_location_id": 137,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:46",
+"fare_amount": 226.0,
+"pu_location_id": 126,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"fare_amount": 233.0,
+"pu_location_id": 133,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"fare_amount": 234.0,
+"pu_location_id": 134,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:58",
+"fare_amount": 238.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:59",
+"fare_amount": 239.0,
+"pu_location_id": 139,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:00",
+"fare_amount": 240.0,
+"pu_location_id": 140,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:01",
+"fare_amount": 241.0,
+"pu_location_id": 141,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:02",
+"fare_amount": 242.0,
+"pu_location_id": 142,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:03",
+"fare_amount": 243.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:04",
+"fare_amount": 244.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:51",
+"fare_amount": 231.0,
+"pu_location_id": 131,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:58",
+"fare_amount": 238.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:59",
+"fare_amount": 239.0,
+"pu_location_id": 139,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:00",
+"fare_amount": 240.0,
+"pu_location_id": 140,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:01",
+"fare_amount": 241.0,
+"pu_location_id": 141,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:02",
+"fare_amount": 242.0,
+"pu_location_id": 142,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:03",
+"fare_amount": 243.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:04",
+"fare_amount": 244.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:51",
+"fare_amount": 231.0,
+"pu_location_id": 131,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:05",
+"fare_amount": 245.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:06",
+"fare_amount": 246.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:07",
+"fare_amount": 247.0,
+"pu_location_id": 147,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:08",
+"fare_amount": 248.0,
+"pu_location_id": 148,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:09",
+"fare_amount": 249.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:10",
+"fare_amount": 250.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:11",
+"fare_amount": 251.0,
+"pu_location_id": 101,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:03:58",
+"fare_amount": 238.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:03",
+"fare_amount": 243.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:08",
+"fare_amount": "N/A",
+"pu_location_id": 148,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:12",
+"fare_amount": 252.0,
+"pu_location_id": 102,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:13",
+"fare_amount": 253.0,
+"pu_location_id": 103,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:14",
+"fare_amount": 254.0,
+"pu_location_id": 104,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:15",
+"fare_amount": 255.0,
+"pu_location_id": 105,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:16",
+"fare_amount": 256.0,
+"pu_location_id": 106,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:17",
+"fare_amount": 257.0,
+"pu_location_id": 107,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:18",
+"fare_amount": 258.0,
+"pu_location_id": 108,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:10",
+"fare_amount": 250.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:14",
+"fare_amount": "N/A",
+"pu_location_id": 104,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:19",
+"fare_amount": 259.0,
+"pu_location_id": 109,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:20",
+"fare_amount": 260.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:21",
+"fare_amount": 261.0,
+"pu_location_id": 111,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:22",
+"fare_amount": 262.0,
+"pu_location_id": 112,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:23",
+"fare_amount": 263.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:24",
+"fare_amount": 264.0,
+"pu_location_id": 114,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:25",
+"fare_amount": 265.0,
+"pu_location_id": 115,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "not-a-date",
+"fare_amount": 261.0,
+"pu_location_id": 111,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:24",
+"fare_amount": 264.0,
+"pu_location_id": 9999,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:26",
+"fare_amount": 266.0,
+"pu_location_id": 116,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:27",
+"fare_amount": 267.0,
+"pu_location_id": 117,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:28",
+"fare_amount": 268.0,
+"pu_location_id": 118,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:29",
+"fare_amount": 269.0,
+"pu_location_id": 119,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:30",
+"fare_amount": 270.0,
+"pu_location_id": 120,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:31",
+"fare_amount": 271.0,
+"pu_location_id": 121,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:32",
+"fare_amount": 272.0,
+"pu_location_id": 122,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:20",
+"fare_amount": 260.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:22",
+"fare_amount": 262.0,
+"pu_location_id": 112,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "not-a-date",
+"fare_amount": 266.0,
+"pu_location_id": 116,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:31",
+"fare_amount": 271.0,
+"pu_location_id": 9999,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:33",
+"fare_amount": 273.0,
+"pu_location_id": 123,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:34",
+"fare_amount": 274.0,
+"pu_location_id": 124,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:35",
+"fare_amount": 275.0,
+"pu_location_id": 125,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:36",
+"fare_amount": 276.0,
+"pu_location_id": 126,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:37",
+"fare_amount": 277.0,
+"pu_location_id": 127,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:38",
+"fare_amount": 278.0,
+"pu_location_id": 128,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:39",
+"fare_amount": 279.0,
+"pu_location_id": 129,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:27",
+"fare_amount": 267.0,
+"pu_location_id": 117,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:40",
+"fare_amount": 280.0,
+"pu_location_id": 130,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:41",
+"fare_amount": 281.0,
+"pu_location_id": 131,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:42",
+"fare_amount": 282.0,
+"pu_location_id": 132,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:43",
+"fare_amount": 283.0,
+"pu_location_id": 133,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:44",
+"fare_amount": 284.0,
+"pu_location_id": 134,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:45",
+"fare_amount": 285.0,
+"pu_location_id": 135,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:46",
+"fare_amount": 286.0,
+"pu_location_id": 136,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:33",
+"fare_amount": 273.0,
+"pu_location_id": 123,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:36",
+"fare_amount": 276.0,
+"pu_location_id": 126,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:37",
+"fare_amount": 277.0,
+"pu_location_id": 127,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:40",
+"fare_amount": 280.0,
+"pu_location_id": 130,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:41",
+"fare_amount": 281.0,
+"pu_location_id": 131,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:42",
+"fare_amount": 282.0,
+"pu_location_id": 132,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:43",
+"fare_amount": 283.0,
+"pu_location_id": 133,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:44",
+"fare_amount": 284.0,
+"pu_location_id": 134,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:45",
+"fare_amount": 285.0,
+"pu_location_id": 135,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:46",
+"fare_amount": 286.0,
+"pu_location_id": 136,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:33",
+"fare_amount": 273.0,
+"pu_location_id": 123,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:36",
+"fare_amount": 276.0,
+"pu_location_id": 126,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:37",
+"fare_amount": 277.0,
+"pu_location_id": 127,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:47",
+"fare_amount": 287.0,
+"pu_location_id": 137,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:48",
+"fare_amount": 288.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:49",
+"fare_amount": 289.0,
+"pu_location_id": 139,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:50",
+"fare_amount": 290.0,
+"pu_location_id": 140,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:51",
+"fare_amount": 291.0,
+"pu_location_id": 141,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:52",
+"fare_amount": 292.0,
+"pu_location_id": 142,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:53",
+"fare_amount": 293.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:42",
+"fare_amount": 282.0,
+"pu_location_id": 132,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:47",
+"fare_amount": 287.0,
+"pu_location_id": 137,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:48",
+"fare_amount": 288.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:49",
+"fare_amount": 289.0,
+"pu_location_id": 139,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:50",
+"fare_amount": 290.0,
+"pu_location_id": 140,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:51",
+"fare_amount": 291.0,
+"pu_location_id": 141,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:52",
+"fare_amount": 292.0,
+"pu_location_id": 142,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:53",
+"fare_amount": 293.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:42",
+"fare_amount": 282.0,
+"pu_location_id": 132,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:54",
+"fare_amount": 294.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:55",
+"fare_amount": 295.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:56",
+"fare_amount": 296.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:57",
+"fare_amount": 297.0,
+"pu_location_id": 147,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:58",
+"fare_amount": 298.0,
+"pu_location_id": 148,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:59",
+"fare_amount": 299.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:00",
+"fare_amount": 300.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:47",
+"fare_amount": 287.0,
+"pu_location_id": 137,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:48",
+"fare_amount": 288.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:54",
+"fare_amount": 294.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:55",
+"fare_amount": 295.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:56",
+"fare_amount": 296.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:57",
+"fare_amount": 297.0,
+"pu_location_id": 147,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:58",
+"fare_amount": 298.0,
+"pu_location_id": 148,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:59",
+"fare_amount": 299.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:00",
+"fare_amount": 300.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:47",
+"fare_amount": 287.0,
+"pu_location_id": 137,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:04:48",
+"fare_amount": 288.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:01",
+"fare_amount": 301.0,
+"pu_location_id": 101,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:02",
+"fare_amount": 302.0,
+"pu_location_id": 102,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:03",
+"fare_amount": 303.0,
+"pu_location_id": 103,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:04",
+"fare_amount": 304.0,
+"pu_location_id": 104,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:05",
+"fare_amount": 305.0,
+"pu_location_id": 105,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:06",
+"fare_amount": 306.0,
+"pu_location_id": 106,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:07",
+"fare_amount": 307.0,
+"pu_location_id": 107,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:01",
+"fare_amount": 301.0,
+"pu_location_id": 9999,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:03",
+"fare_amount": 303.0,
+"pu_location_id": 103,
+"trip_distance": -3.2
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:08",
+"fare_amount": 308.0,
+"pu_location_id": 108,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:09",
+"fare_amount": 309.0,
+"pu_location_id": 109,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:10",
+"fare_amount": 310.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:11",
+"fare_amount": 311.0,
+"pu_location_id": 111,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:12",
+"fare_amount": 312.0,
+"pu_location_id": 112,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:13",
+"fare_amount": 313.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:14",
+"fare_amount": 314.0,
+"pu_location_id": 114,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:05",
+"fare_amount": 305.0,
+"pu_location_id": 105,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:08",
+"fare_amount": 308.0,
+"pu_location_id": 108,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:09",
+"fare_amount": 309.0,
+"pu_location_id": 109,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:10",
+"fare_amount": 310.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:11",
+"fare_amount": 311.0,
+"pu_location_id": 111,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:12",
+"fare_amount": 312.0,
+"pu_location_id": 112,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:13",
+"fare_amount": 313.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:14",
+"fare_amount": 314.0,
+"pu_location_id": 114,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:05",
+"fare_amount": 305.0,
+"pu_location_id": 105,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"fare_amount": 310.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:15",
+"fare_amount": 315.0,
+"pu_location_id": 115,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:16",
+"fare_amount": 316.0,
+"pu_location_id": 116,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:17",
+"fare_amount": 317.0,
+"pu_location_id": 117,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:18",
+"fare_amount": 318.0,
+"pu_location_id": 118,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:19",
+"fare_amount": 319.0,
+"pu_location_id": 119,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:20",
+"fare_amount": 320.0,
+"pu_location_id": 120,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:21",
+"fare_amount": 321.0,
+"pu_location_id": 121,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:15",
+"fare_amount": 315.0,
+"pu_location_id": 115,
+"trip_distance": -3.2
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:18",
+"fare_amount": 318.0,
+"pu_location_id": 118,
+"trip_distance": -3.2
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:22",
+"fare_amount": 322.0,
+"pu_location_id": 122,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:23",
+"fare_amount": 323.0,
+"pu_location_id": 123,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:24",
+"fare_amount": 324.0,
+"pu_location_id": 124,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:25",
+"fare_amount": 325.0,
+"pu_location_id": 125,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:26",
+"fare_amount": 326.0,
+"pu_location_id": 126,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:27",
+"fare_amount": 327.0,
+"pu_location_id": 127,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:28",
+"fare_amount": 328.0,
+"pu_location_id": 128,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:16",
+"fare_amount": 316.0,
+"pu_location_id": 116,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:24",
+"fare_amount": 324.0,
+"pu_location_id": 9999,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"fare_amount": 326.0,
+"pu_location_id": 126,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:29",
+"fare_amount": 329.0,
+"pu_location_id": 129,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:30",
+"fare_amount": 330.0,
+"pu_location_id": 130,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:31",
+"fare_amount": 331.0,
+"pu_location_id": 131,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:32",
+"fare_amount": 332.0,
+"pu_location_id": 132,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:33",
+"fare_amount": 333.0,
+"pu_location_id": 133,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:34",
+"fare_amount": 334.0,
+"pu_location_id": 134,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:35",
+"fare_amount": 335.0,
+"pu_location_id": 135,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:28",
+"fare_amount": 328.0,
+"pu_location_id": 128,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:36",
+"fare_amount": 336.0,
+"pu_location_id": 136,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:37",
+"fare_amount": 337.0,
+"pu_location_id": 137,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:38",
+"fare_amount": 338.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:39",
+"fare_amount": 339.0,
+"pu_location_id": 139,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:40",
+"fare_amount": 340.0,
+"pu_location_id": 140,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:41",
+"fare_amount": 341.0,
+"pu_location_id": 141,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:42",
+"fare_amount": 342.0,
+"pu_location_id": 142,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:42",
+"fare_amount": 342.0,
+"pu_location_id": 9999,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:43",
+"fare_amount": 343.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:44",
+"fare_amount": 344.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:45",
+"fare_amount": 345.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:46",
+"fare_amount": 346.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:47",
+"fare_amount": 347.0,
+"pu_location_id": 147,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:48",
+"fare_amount": 348.0,
+"pu_location_id": 148,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:49",
+"fare_amount": 349.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:36",
+"fare_amount": 336.0,
+"pu_location_id": 136,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:41",
+"fare_amount": 341.0,
+"pu_location_id": 141,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:43",
+"fare_amount": 343.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:44",
+"fare_amount": 344.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:45",
+"fare_amount": 345.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:46",
+"fare_amount": 346.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:47",
+"fare_amount": 347.0,
+"pu_location_id": 147,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:48",
+"fare_amount": 348.0,
+"pu_location_id": 148,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:49",
+"fare_amount": 349.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:36",
+"fare_amount": 336.0,
+"pu_location_id": 136,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:41",
+"fare_amount": 341.0,
+"pu_location_id": 141,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:50",
+"fare_amount": 350.0,
+"pu_location_id": 100,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:51",
+"fare_amount": 351.0,
+"pu_location_id": 101,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:52",
+"fare_amount": 352.0,
+"pu_location_id": 102,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:53",
+"fare_amount": 353.0,
+"pu_location_id": 103,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:54",
+"fare_amount": 354.0,
+"pu_location_id": 104,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:55",
+"fare_amount": 355.0,
+"pu_location_id": 105,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:56",
+"fare_amount": 356.0,
+"pu_location_id": 106,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:44",
+"fare_amount": 344.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:45",
+"fare_amount": 345.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:50",
+"fare_amount": "N/A",
+"pu_location_id": 100,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:57",
+"fare_amount": 357.0,
+"pu_location_id": 107,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:58",
+"fare_amount": 358.0,
+"pu_location_id": 108,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:59",
+"fare_amount": 359.0,
+"pu_location_id": 109,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:00",
+"fare_amount": 360.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:01",
+"fare_amount": 361.0,
+"pu_location_id": 111,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:02",
+"fare_amount": 362.0,
+"pu_location_id": 112,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:03",
+"fare_amount": 363.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:55",
+"fare_amount": 355.0,
+"pu_location_id": 105,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:01",
+"fare_amount": "N/A",
+"pu_location_id": 111,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:04",
+"fare_amount": 364.0,
+"pu_location_id": 114,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:05",
+"fare_amount": 365.0,
+"pu_location_id": 115,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:06",
+"fare_amount": 366.0,
+"pu_location_id": 116,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:07",
+"fare_amount": 367.0,
+"pu_location_id": 117,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:08",
+"fare_amount": 368.0,
+"pu_location_id": 118,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:09",
+"fare_amount": 369.0,
+"pu_location_id": 119,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:10",
+"fare_amount": 370.0,
+"pu_location_id": 120,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:58",
+"fare_amount": 358.0,
+"pu_location_id": 108,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:00",
+"fare_amount": 360.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:02",
+"fare_amount": 362.0,
+"pu_location_id": 112,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:03",
+"fare_amount": 363.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:04",
+"fare_amount": 364.0,
+"pu_location_id": 114,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:05",
+"fare_amount": 365.0,
+"pu_location_id": 115,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:06",
+"fare_amount": 366.0,
+"pu_location_id": 116,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:07",
+"fare_amount": 367.0,
+"pu_location_id": 117,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:08",
+"fare_amount": 368.0,
+"pu_location_id": 118,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:09",
+"fare_amount": 369.0,
+"pu_location_id": 119,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:10",
+"fare_amount": 370.0,
+"pu_location_id": 120,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:05:58",
+"fare_amount": 358.0,
+"pu_location_id": 108,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:00",
+"fare_amount": 360.0,
+"pu_location_id": 110,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:02",
+"fare_amount": 362.0,
+"pu_location_id": 112,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:03",
+"fare_amount": 363.0,
+"pu_location_id": 113,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"fare_amount": 370.0,
+"pu_location_id": 120,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:11",
+"fare_amount": 371.0,
+"pu_location_id": 121,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:12",
+"fare_amount": 372.0,
+"pu_location_id": 122,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:13",
+"fare_amount": 373.0,
+"pu_location_id": 123,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:14",
+"fare_amount": 374.0,
+"pu_location_id": 124,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:15",
+"fare_amount": 375.0,
+"pu_location_id": 125,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:16",
+"fare_amount": 376.0,
+"pu_location_id": 126,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:17",
+"fare_amount": 377.0,
+"pu_location_id": 127,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:05",
+"fare_amount": 365.0,
+"pu_location_id": 115,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "not-a-date",
+"fare_amount": 375.0,
+"pu_location_id": 125,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:18",
+"fare_amount": 378.0,
+"pu_location_id": 128,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:19",
+"fare_amount": 379.0,
+"pu_location_id": 129,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:20",
+"fare_amount": 380.0,
+"pu_location_id": 130,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:21",
+"fare_amount": 381.0,
+"pu_location_id": 131,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:22",
+"fare_amount": 382.0,
+"pu_location_id": 132,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:23",
+"fare_amount": 383.0,
+"pu_location_id": 133,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:24",
+"fare_amount": 384.0,
+"pu_location_id": 134,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"fare_amount": 379.0,
+"pu_location_id": 129,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:25",
+"fare_amount": 385.0,
+"pu_location_id": 135,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:26",
+"fare_amount": 386.0,
+"pu_location_id": 136,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:27",
+"fare_amount": 387.0,
+"pu_location_id": 137,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:28",
+"fare_amount": 388.0,
+"pu_location_id": 138,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:29",
+"fare_amount": 389.0,
+"pu_location_id": 139,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:30",
+"fare_amount": 390.0,
+"pu_location_id": 140,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:31",
+"fare_amount": 391.0,
+"pu_location_id": 141,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:20",
+"fare_amount": 380.0,
+"pu_location_id": 130,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:24",
+"fare_amount": 384.0,
+"pu_location_id": 134,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:32",
+"fare_amount": 392.0,
+"pu_location_id": 142,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:33",
+"fare_amount": 393.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:34",
+"fare_amount": 394.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:35",
+"fare_amount": 395.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:36",
+"fare_amount": 396.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:37",
+"fare_amount": 397.0,
+"pu_location_id": 147,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:38",
+"fare_amount": 398.0,
+"pu_location_id": 148,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:27",
+"fare_amount": 387.0,
+"pu_location_id": 137,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:32",
+"fare_amount": 392.0,
+"pu_location_id": 142,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:33",
+"fare_amount": 393.0,
+"pu_location_id": 143,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:34",
+"fare_amount": 394.0,
+"pu_location_id": 144,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:35",
+"fare_amount": 395.0,
+"pu_location_id": 145,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:36",
+"fare_amount": 396.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:37",
+"fare_amount": 397.0,
+"pu_location_id": 147,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:38",
+"fare_amount": 398.0,
+"pu_location_id": 148,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:27",
+"fare_amount": 387.0,
+"pu_location_id": 137,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:39",
+"fare_amount": 399.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:36",
+"fare_amount": 396.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+}
+]
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:39",
+"fare_amount": 399.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+},
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:36",
+"fare_amount": 396.0,
+"pu_location_id": 146,
+"trip_distance": 1.5
+}
+]
+},
+{
+"raw": "{this is not json"
+},
+{
+"rows": [
+{
+"vendor_id": 2,
+"pickup_at": "2026-01-26T10:06:39",
+"fare_amount": 399.0,
+"pu_location_id": 149,
+"trip_distance": 1.5
+}
+]
+}
+]

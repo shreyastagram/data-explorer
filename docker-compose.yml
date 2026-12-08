@@ -1,0 +1,135 @@
+name: data-explorer
+# Configuration: every variable below has a working default; override via .env (see .env.example).
+
+x-ch-env: &ch-env
+  CLICKHOUSE_HOST: clickhouse
+  CLICKHOUSE_USER: ${CLICKHOUSE_USER:-admin}
+  CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD:-admin}
+
+x-sqs-env: &sqs-env
+  # Unset SQS_ENDPOINT_URL to run against real AWS SQS (credentials from the normal AWS chain).
+  SQS_ENDPOINT_URL: ${SQS_ENDPOINT_URL:-http://elasticmq:9324}
+  SQS_QUEUE_NAME: trips-ingest
+  SQS_DLQ_NAME: trips-ingest-dlq
+  AWS_REGION: ${AWS_REGION:-us-east-1}
+  AWS_ACCESS_KEY_ID: ${AWS_ACCESS_KEY_ID:-local}
+  AWS_SECRET_ACCESS_KEY: ${AWS_SECRET_ACCESS_KEY:-local}
+
+x-data-env: &data-env
+  DATA_MONTH: ${DATA_MONTH:-2026-01}
+  INITIAL_CUTOFF: ${INITIAL_CUTOFF:-2026-01-25}
+
+services:
+  clickhouse:
+    image: clickhouse/clickhouse-server:25.8
+    environment:
+      CLICKHOUSE_USER: ${CLICKHOUSE_USER:-admin}
+      CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD:-admin}
+      CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: 1
+      EXPLORER_USER: ${EXPLORER_USER:-explorer}
+      EXPLORER_PASSWORD: ${EXPLORER_PASSWORD:-explorer}
+    ports: ["8123:8123"]
+    restart: unless-stopped
+    ulimits:
+      nofile: { soft: 262144, hard: 262144 }
+    volumes:
+      - ./infra/clickhouse/init:/docker-entrypoint-initdb.d:ro
+      - clickhouse-data:/var/lib/clickhouse
+    healthcheck:
+      test: ["CMD", "clickhouse-client", "--user", "${CLICKHOUSE_USER:-admin}", "--password", "${CLICKHOUSE_PASSWORD:-admin}", "-q", "SELECT 1 FROM taxi.trips LIMIT 1"]
+      interval: 3s
+      retries: 40
+
+  elasticmq:
+    image: softwaremill/elasticmq-native:1.6.14
+    ports: ["9324:9324", "9325:9325"]
+    restart: unless-stopped  # in-memory queues: messages still queued at a restart are lost (real SQS keeps them)
+    volumes:
+      - ./infra/elasticmq/elasticmq.conf:/opt/elasticmq.conf:ro
+
+  loader:
+    build: ./ingestion
+    command: python -m ingestion.loader
+    environment: { <<: [*ch-env, *data-env] }
+    volumes: ["./data:/data"]
+    depends_on:
+      clickhouse: { condition: service_healthy }
+
+  worker:
+    build: ./ingestion
+    command: python -m ingestion.worker
+    environment: { <<: [*ch-env, *sqs-env, *data-env] }
+    restart: unless-stopped
+    stop_grace_period: 30s  # finishes the current batch; unacknowledged messages return to the queue
+    mem_limit: 512m
+    depends_on:
+      clickhouse: { condition: service_healthy }
+      elasticmq: { condition: service_started }
+
+  # Live stream: docker compose run --rm producer --rate 500
+  producer:
+    build: ./ingestion
+    entrypoint: ["python", "-m", "ingestion.producer"]
+    environment: { <<: [*ch-env, *sqs-env, *data-env] }
+    volumes: ["./data:/data"]
+    profiles: ["stream"]
+    depends_on:
+      elasticmq: { condition: service_started }
+
+  backend:
+    build: ./backend
+    env_file: [{ path: .env, required: false }]  # passes any backend setting from .env (e.g. AGENT_MAX_STEPS)
+    environment:
+      <<: [*ch-env, *sqs-env]
+      EXPLORER_USER: ${EXPLORER_USER:-explorer}
+      EXPLORER_PASSWORD: ${EXPLORER_PASSWORD:-explorer}
+      # LLM: local Ollama by default; LLM_PROVIDER=openai + LLM_BASE_URL/LLM_MODEL/LLM_API_KEY for a hosted API.
+      LLM_PROVIDER: ${LLM_PROVIDER:-ollama}
+      LLM_BASE_URL: ${LLM_BASE_URL:-}
+      LLM_MODEL: ${LLM_MODEL:-}
+      LLM_API_KEY: ${LLM_API_KEY:-}
+      LLM_TIMEOUT_S: ${LLM_TIMEOUT_S:-300}
+      # Point at a host Ollama (GPU) with OLLAMA_BASE_URL=http://host.docker.internal:11434
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://ollama:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen2.5-coder:7b}
+      APP_ENV: ${APP_ENV:-development}
+      LOG_FORMAT: ${LOG_FORMAT:-text}
+      CORS_ORIGINS: ${CORS_ORIGINS:-}
+      MAX_CONCURRENT_ASKS: ${MAX_CONCURRENT_ASKS:-4}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+    ports: ["8000:8000"]
+    restart: unless-stopped
+    stop_grace_period: 30s  # uvicorn finishes in-flight answers for up to 20 s
+    mem_limit: 1g
+    volumes: ["backend-state:/state"]
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    depends_on:
+      clickhouse: { condition: service_healthy }
+
+  frontend:
+    build: ./frontend
+    ports: ["8080:8080"]
+    restart: unless-stopped
+    mem_limit: 128m
+    depends_on:
+      backend: { condition: service_healthy }
+
+  ollama:
+    image: ollama/ollama:0.40.18
+    restart: unless-stopped
+    environment:
+      OLLAMA_KEEP_ALIVE: ${OLLAMA_KEEP_ALIVE:-1h}  # keep the model in memory between questions (reloading costs minutes on CPU)
+    volumes: ["ollama-models:/root/.ollama"]
+
+  # One-shot: downloads the model into the ollama volume (first run only; ~4.7 GB).
+  ollama-pull:
+    image: ollama/ollama:0.40.18
+    entrypoint: ["ollama", "pull", "${OLLAMA_MODEL:-qwen2.5-coder:7b}"]
+    environment: { OLLAMA_HOST: "ollama:11434" }
+    restart: on-failure  # resumes a partial download after network errors
+    depends_on: [ollama]
+
+volumes:
+  clickhouse-data:
+  backend-state:
+  ollama-models:

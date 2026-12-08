@@ -1,0 +1,17 @@
+# Repo-wide Python tooling. Each service keeps its own requirements.txt and Dockerfile.
+[tool.pytest.ini_options]
+pythonpath = ["backend", "ingestion", "tests"]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["backend", "ingestion", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B008", "E501"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["app", "ingestion", "support"]

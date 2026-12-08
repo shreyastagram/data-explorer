@@ -1,0 +1,53 @@
+# Live agent check after adding dataset notes (qwen2.5-coder:7b, CPU Ollama, clean DB, 2026-12-08).
+# Run 1: prompt v7, plans generated fresh. Run 2: summary prompt gets only SQL-relevant notes (plans from run 1's cache, summaries regenerated).
+
+## Run 1
+### Top 10 pickup zones by total revenue  (61s)
+sql: SELECT zones.zone, sumIf(trips.total_amount, trips.payment_type NOT IN (3, 4)) AS revenue FROM trips JOIN zones ON trips.pu_location_id = zones.location_id GROUP BY zones.location_id, zones.zone ORDER BY revenue DESC LIMIT 10
+done: {'status': 'ok', 'llm_calls': 2, 'prompt_tokens': 2673, 'stop_reason': 'answered'}
+summary: The top 10 pickup zones by total revenue are as follows:  1. JFK Airport: $11,133,937.98 2. LaGuardia Airport: $5,662,891.44 3. Midtown Center: $3,857,817.05 4. Upper East Side North: $3,436,500.30 5. Upper East Side South: $3,428,315.05 6. Times Sq/Theatre District: $3,064,813.58 7. Penn Station/Madison Sq West: $2,786,854.07 8. Midtown East: $2,756,866.24 9. Lincoln Square East: $2,536,980.67 10. East Village: $2,519,468.06
+### Which pickup zones earn the most money?  (63s)
+sql: SELECT zones.location_id, zones.zone, SUM(total_amount) AS revenue FROM trips JOIN zones ON trips.pu_location_id = zones.location_id WHERE payment_type NOT IN (3, 4) GROUP BY zones.location_id, zones.zone ORDER BY revenue DESC LIMIT 10
+done: {'status': 'ok', 'llm_calls': 2, 'prompt_tokens': 2759, 'stop_reason': 'answered'}
+summary: The pickup zones that earn the most money are: 1. JFK Airport (Location ID: 132) with $11,133,937.98 2. LaGuardia Airport (Location ID: 138) with $5,662,891.44 3. Midtown Center (Location ID: 161) with $3,857,817.05 4. Upper East Side North (Location ID: 236) with $3,436,500.30 5. Upper East Side South (Location ID: 237) with $3,428,315.05 6. Times Sq/Theatre District (Location ID: 230) with $3,064,813.58 7. Penn Station/Madison Sq West (Location
+### Total revenue by borough  (47s)
+sql: SELECT zones.borough, sumIf(trips.total_amount, trips.payment_type NOT IN (3, 4)) AS revenue FROM trips JOIN zones ON trips.pu_location_id = zones.location_id GROUP BY zones.borough ORDER BY revenue DESC LIMIT 5
+done: {'status': 'ok', 'llm_calls': 3, 'prompt_tokens': 4054, 'stop_reason': 'answered'}
+summary: The total revenue by borough, excluding No charge and Dispute trips, is as follows: - Manhattan: $80,620,524.44 - Queens: $20,927,763.72 - Brooklyn: $5,490,319.82 - Bronx: $1,330,643.91 - N/A: $153,268.39
+### Average number of passengers per trip by payment type  (42s)
+sql: SELECT transform(payment_type, [0, 1, 2, 3, 4, 5, 6], ['Flex fare', 'Credit card', 'Cash', 'No charge', 'Dispute', 'Unknown', 'Voided'], 'Other') AS payment, avgIf(passenger_count, payment_type IS NOT NULL) AS avg_passenger_count FROM trips GROUP BY payment
+done: {'status': 'ok', 'llm_calls': 2, 'prompt_tokens': 2520, 'stop_reason': 'answered'}
+summary: The average number of passengers per trip by payment type is as follows: - Dispute: 1.29 - Cash: 1.31 - Credit card: 1.25 - No charge: 1.16 - Flex fare: Unknown (no data available)
+### Average fare by payment type  (52s)
+sql: SELECT transform(payment_type, [0, 1, 2, 3, 4, 5, 6], ['Flex fare', 'Credit card', 'Cash', 'No charge', 'Dispute', 'Unknown', 'Voided'], 'Other') AS payment, avg(fare_amount) AS avg_fare FROM trips GROUP BY payment ORDER BY avg_fare DESC LIMIT 10
+done: {'status': 'ok', 'llm_calls': 2, 'prompt_tokens': 2521, 'stop_reason': 'answered'}
+summary: The average fare by payment type, excluding No charge and Dispute trips, is as follows: - Flex fare: $25.38 - Dispute: $23.16 - Credit card: $19.56 - Cash: $19.44 - No charge: $17.37
+### Busiest 5 drop-off zones  (38s)
+sql: SELECT zones.location_id, zones.zone, COUNT(*) AS trip_count FROM trips JOIN zones ON trips.do_location_id = zones.location_id WHERE zones.location_id NOT IN (264, 265) GROUP BY zones.location_id, zones.zone ORDER BY trip_count DESC LIMIT 5
+done: {'status': 'ok', 'llm_calls': 2, 'prompt_tokens': 2492, 'stop_reason': 'answered'}
+summary: The busiest 5 drop-off zones are: 1. Upper East Side North (236) with 155,421 trips 2. Upper East Side South (237) with 145,379 trips 3. Midtown Center (161) with 120,150 trips 4. Murray Hill (170) with 98,614 trips 5. Times Sq/Theatre District (230) with 97,493 trips
+### Why did trips drop on January 25?  (7s)
+done: {'status': 'cannot_answer', 'llm_calls': 2, 'prompt_tokens': 3278, 'stop_reason': 'cannot_answer'}
+summary: 
+
+## Run 2
+### Top 10 pickup zones by total revenue  (36s) cache_hit=True status=ok
+sql: SELECT zones.zone, sumIf(trips.total_amount, trips.payment_type NOT IN (3, 4)) AS revenue FROM trips JOIN zones ON trips.pu_location_id = zones.location_id GROUP BY zones.location_id, zones.zone ORDER BY revenue DESC LIMIT 10
+summary: The top 10 pickup zones by total revenue are as follows:  1. JFK Airport: $11,133,937.98 2. LaGuardia Airport: $5,662,891.44 3. Midtown Center: $3,857,817.05 4. Upper East Side North: $3,436,500.30 5. Upper East Side South: $3,428,315.05 6. Times Sq/Theatre District: $3,064,813.58 7. Penn Station/Madison Sq West: $2,786,854.07 8. Midtown East: $2,756,866.24 9. Lincoln Square East: $2,536,980.67 10. East Village: $2,519,468.06
+### Which pickup zones earn the most money?  (21s) cache_hit=True status=ok
+sql: SELECT zones.location_id, zones.zone, SUM(total_amount) AS revenue FROM trips JOIN zones ON trips.pu_location_id = zones.location_id WHERE payment_type NOT IN (3, 4) GROUP BY zones.location_id, zones.zone ORDER BY revenue DESC LIMIT 10
+summary: The pickup zones that earn the most money are JFK Airport (location_id 132) with $11,133,937.98, LaGuardia Airport (location_id 138) with $5,662,891.44, and Midtown Center (location_id 161) with $3,857,817.05.
+### Total revenue by borough  (17s) cache_hit=True status=ok
+sql: SELECT zones.borough, sumIf(trips.total_amount, trips.payment_type NOT IN (3, 4)) AS revenue FROM trips JOIN zones ON trips.pu_location_id = zones.location_id GROUP BY zones.borough ORDER BY revenue DESC LIMIT 5
+summary: The total revenue by borough, excluding No charge and Dispute trips, is as follows: Manhattan has the highest revenue at $80,620,524.44, followed by Queens with $20,927,763.72, Brooklyn with $5,490,319.82, Bronx with $1,330,643.91, and N/A with $153,268.39.
+### Average number of passengers per trip by payment type  (15s) cache_hit=True status=ok
+sql: SELECT transform(payment_type, [0, 1, 2, 3, 4, 5, 6], ['Flex fare', 'Credit card', 'Cash', 'No charge', 'Dispute', 'Unknown', 'Voided'], 'Other') AS payment, avgIf(passenger_count, payment_type IS NOT NULL) AS avg_passenger_count FROM trips GROUP BY payment
+summary: The average number of passengers per trip by payment type is as follows: - Cash: 1.31 - Credit card: 1.25 - No charge: 1.16 - Flex fare: Unknown (30% of trips have NULL passenger_count) - Dispute: 1.29
+### Average fare by payment type  (14s) cache_hit=True status=ok
+sql: SELECT transform(payment_type, [0, 1, 2, 3, 4, 5, 6], ['Flex fare', 'Credit card', 'Cash', 'No charge', 'Dispute', 'Unknown', 'Voided'], 'Other') AS payment, avg(fare_amount) AS avg_fare FROM trips GROUP BY payment ORDER BY avg_fare DESC LIMIT 10
+summary: The average fare by payment type, from highest to lowest, is as follows: Flex fare ($25.38), Dispute ($23.16), Credit card ($19.56), Cash ($19.44), and No charge ($17.37).
+### Busiest 5 drop-off zones  (19s) cache_hit=True status=ok
+sql: SELECT zones.location_id, zones.zone, COUNT(*) AS trip_count FROM trips JOIN zones ON trips.do_location_id = zones.location_id WHERE zones.location_id NOT IN (264, 265) GROUP BY zones.location_id, zones.zone ORDER BY trip_count DESC LIMIT 5
+summary: The busiest 5 drop-off zones are: 1. Upper East Side North (236) with 155,421 trips 2. Upper East Side South (237) with 145,379 trips 3. Midtown Center (161) with 120,150 trips 4. Murray Hill (170) with 98,614 trips 5. Times Sq/Theatre District (230) with 97,493 trips
+### Why did trips drop on January 25?  (15s) cache_hit=False status=cannot_answer
+summary: 

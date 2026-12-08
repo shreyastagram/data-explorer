@@ -1,0 +1,24 @@
+EVIDENCE  clean (no integration-test writes recorded)
+
+SOURCE  yellow_tripdata_2026-01.parquet: 3,724,889 rows
+  initial slice (pickup < 2026-01-25): 2,914,201   stream slice: 810,688
+  valid after rules: 3,684,736   distinct valid trips: 3,684,736 (0 exact duplicate rows in the source)
+
+INITIAL LOAD (load_log)
+  loaded 2,881,976 + rejected 32,225 = 2,914,201  vs slice 2,914,201  [OK]
+  unique trips stored: 2,881,976 vs loaded 2,881,976  [OK]
+  unique rejected rows stored: 32,225 vs 32,225  [OK]
+
+STREAM (ingest_log: 22,822 messages)
+  rows received 843,935 = inserted 827,589 + rejected 16,346  [OK]   (includes producer duplicates, resends, corrupted copies)
+  unique trips stored: 802,760 vs valid stream trips in the source 802,760  [OK]
+  duplicate rows collapsed: 24,829   repeated rejects collapsed: 248
+  unique rejected rows: 16,098 = explained by the source 7,928 + corrupted copies injected by the producer 8,170  [OK]
+
+QUARANTINE
+  dead-letter queue: 0 messages (undecodable bodies; rows unknown)
+  main queue backlog: 0 messages
+
+TOTAL
+  unique trips in `trips`: 3,684,736
+  expected: 3,684,736 distinct valid source trips (corrupted copies add rejects, never replace trips)  [OK]

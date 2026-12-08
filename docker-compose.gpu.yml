@@ -1,0 +1,5 @@
+# Optional: run the bundled Ollama on an NVIDIA GPU (Docker Desktop/WSL2 or nvidia-container-toolkit).
+# docker compose -f docker-compose.yml -f docker-compose.gpu.yml up -d
+services:
+  ollama:
+    gpus: all

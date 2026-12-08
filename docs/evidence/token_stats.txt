@@ -1,0 +1,11 @@
+Source: question_log in the backend SQLite (fresh volume, 2026-12-08). Token counts are the model server's own counts.
+Rows: final scored eval (31 cases x 3, plan cache off) + live UI check + plan-cache pairs (same question asked twice).
+
+status, cache_hit, questions, avg_prompt_tokens, avg_completion_tokens, avg_llm_calls, avg_latency_ms
+('cannot_answer', 0, 18, 4296.0, 46.0, 2.0, 5829.0)
+('ok', 0, 82, 3477.0, 181.0, 2.13, 19961.0)
+('ok', 1, 5, 504.0, 37.0, 1.0, 3708.0)
+('reply', 0, 19, 370.0, 5.0, 0.16, 643.0)
+
+model-backed answered questions (ok, llm_calls>0), cold:
+(82, 3477.0, 181.0, 2.13)
